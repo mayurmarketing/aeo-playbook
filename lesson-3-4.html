@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The technical checks · AEO by Ahrefs Playbook</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">AEO by Ahrefs Playbook</a>
+    <span class="brand-note">Course notes</span>
+  </div>
+</header>
+<main>
+<div class="wrap narrow">
+  <div class="topic-head">
+    <a class="crumb" href="index.html">&larr; All lessons</a>
+    <p class="kicker">Module 3 &middot; Execution &middot; Lesson 3.4</p>
+    <h1>The technical checks</h1>
+    <p class="topic-sub">Six checks. Most sites are accidentally blocking AI, and the fix is usually five minutes in robots.txt.</p>
+    <p class="lesson-meta">7:50 &middot; <a href="https://www.youtube.com/watch?v=RyJYGpVyl0o" target="_blank" rel="noopener">Watch on YouTube</a> &middot; <a href="https://ahrefs.com/academy/aeo-course/lesson-3-4" target="_blank" rel="noopener">Lesson on Ahrefs</a></p>
+  </div>
+
+  <section class="part">
+    <h2>What it is</h2>
+    <p class="lead-p">Not a code lesson. It is about making sure AI can reach and read what you publish. Around 5.9% of 140 million websites block GPTBot, which makes them invisible to ChatGPT.</p>
+  </section>
+
+  <section class="part">
+    <h2>Key points</h2>
+    <ul class="points">
+<li><strong>1. Check robots.txt for AI bots.</strong> The ones that matter: GPTBot and OAI-SearchBot (OpenAI), ClaudeBot (Anthropic), Google-Extended (Google). Look for Disallow rules against them. Templates and old configs inherit blocks quietly, and Cloudflare&#x27;s AI bot control can add them by default.</li>
+<li><strong>2. llms.txt is not worth prioritising.</strong> No major provider officially supports it. Ahrefs checked 137,000 sites and found 97% of llms.txt files were never requested. Harmless to publish, not a priority.</li>
+<li><strong>3. JavaScript can hide your content.</strong> Gemini and Copilot render JavaScript; ChatGPT&#x27;s crawler does not. If the page is built client-side, ChatGPT sees an empty shell. Server-side rendering fixes it. Quick test: turn JavaScript off and load your own site.</li>
+<li><strong>4. Page speed matters more here.</strong> AI fetches, parses and chunks pages in real time, and a slow page can be dropped before it is even scored. Core Web Vitals work you did for SEO already covers most of this.</li>
+<li><strong>5. Clean HTML structure.</strong> H1 for the title, H2 for sections, H3 for subsections, one idea per paragraph. Models chunk at heading boundaries, so logical structure is what lets a clean answer be extracted.</li>
+<li><strong>6. Schema is a nice-to-have.</strong> Article, FAQ, HowTo and LocalBusiness markup help machines understand the page, but there is no confirmed data that it improves AI citations. Keep what you have, do not build a project around it.</li>
+<li><strong>Bonus: fix hallucinated URLs.</strong> AI assistants send visitors to 404 pages 2.87 times more often than Google does, and about 1% of ChatGPT&#x27;s clicked URLs 404. Check analytics for 404s with AI referrers and redirect the ones getting real traffic.</li>
+    </ul>
+  </section>
+
+  <section class="part">
+  <h2>Numbers</h2>
+  <table class="plain numbers">
+    <tbody>
+<tr><td class="n">5.9%</td><td>of 140 million sites block GPTBot</td></tr>
+<tr><td class="n">97%</td><td>of llms.txt files are never requested</td></tr>
+<tr><td class="n">2.87x</td><td>more likely for AI assistants to send visitors to a 404 than Google</td></tr>
+    </tbody>
+  </table>
+</section>
+
+  <section class="part">
+    <h2>What to do</h2>
+    <ul class="points do">
+<li>Open yourdomain.com/robots.txt and look for Disallow lines against GPTBot, OAI-SearchBot, ClaudeBot or Google-Extended. Five minutes, do it first.</li>
+<li>Load your key pages with JavaScript disabled. If the content vanishes, ChatGPT cannot see it either.</li>
+<li>Search analytics for 404 pages with AI referrers and redirect the ones with traffic.</li>
+    </ul>
+  </section>
+
+  <nav class="pn"><a class="prev" href="lesson-3-3.html"><span>Previous</span>YouTube for AI visibility</a><a class="next" href="lesson-4-1.html"><span>Next</span>Track AI traffic</a></nav>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Personal notes on the <a href="https://ahrefs.com/academy/aeo-course" target="_blank" rel="noopener">Answer Engine Optimization course by Ahrefs</a>. All research and figures are Ahrefs'. Summary and wording are mine.</p>
+  </div>
+</footer>
+</body>
+</html>

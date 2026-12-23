@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track AI traffic · AEO by Ahrefs Playbook</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">AEO by Ahrefs Playbook</a>
+    <span class="brand-note">Course notes</span>
+  </div>
+</header>
+<main>
+<div class="wrap narrow">
+  <div class="topic-head">
+    <a class="crumb" href="index.html">&larr; All lessons</a>
+    <p class="kicker">Module 4 &middot; Measurement &middot; Lesson 4.1</p>
+    <h1>Track AI traffic</h1>
+    <p class="topic-sub">Three pillars: referral traffic, bot activity, and asking people how they found you.</p>
+    <p class="lesson-meta">7:30 &middot; <a href="https://www.youtube.com/watch?v=9TpyYFcAhmk" target="_blank" rel="noopener">Watch on YouTube</a> &middot; <a href="https://ahrefs.com/academy/aeo-course/lesson-4-1" target="_blank" rel="noopener">Lesson on Ahrefs</a></p>
+  </div>
+
+  <section class="part">
+    <h2>What it is</h2>
+    <p class="lead-p">Measurement, and an honest account of how much of it is missing. AI platforms strip referral data inconsistently, so every number here is an undercount and the trend matters more than the total.</p>
+  </section>
+
+  <section class="part">
+    <h2>Key points</h2>
+    <ul class="points">
+<li><strong>Pillar 1: AI referral traffic.</strong> In GA4, copy your default channel group and add a channel called AI traffic with a source regex covering chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com, claude.ai and deepseek.com. Then read it under Reports, Acquisition, Traffic acquisition.</li>
+<li><strong>Expect it to undercount.</strong> ChatGPT strips the referrer on content links for paid accounts, Copilot on Windows and Perplexity in its desktop app do not pass it, and Grok does not pass it at all. Use the channel for direction, not for the true total.</li>
+<li><strong>Read two things in it.</strong> Pages already getting AI traffic, which need to stay fresh with clear calls to action, and important pages getting none, which is either a content, crawling or topic problem worth investigating.</li>
+<li><strong>Pillar 2: AI bot activity.</strong> Two kinds: training bots (GPTBot, Google-Extended) and search and citation bots (ChatGPT-User, OAI-SearchBot). Citation bots are the ones that can send you traffic. Bots hit pages far more often than humans do, so the pages they read most are your best citation candidates.</li>
+<li><strong>How to see bots.</strong> Server logs if you have them, or a bot analytics tool with a Cloudflare integration, which works on the free plan. Look for pages hit repeatedly by a citation bot, and important pages no bot ever touches.</li>
+<li><strong>Pillar 3: self-reported attribution.</strong> Most AI impact never shows in analytics. Someone gets your name from ChatGPT, then types it into the browser or Googles it, and it lands as direct or organic. The only fix is asking: a &#x27;how did you hear about us&#x27; question at sign-up or checkout, with AI assistant and AI search as options.</li>
+<li><strong>Why it is worth the effort.</strong> About 3% of Ahrefs&#x27; conversions over the last year came from AI by self-report, and those visitors converted 23 times better than organic. That would have been invisible without asking.</li>
+    </ul>
+  </section>
+
+  <section class="part">
+  <h2>Numbers</h2>
+  <table class="plain numbers">
+    <tbody>
+<tr><td class="n">3%</td><td>of Ahrefs&#x27; conversions came from AI, by self-report</td></tr>
+<tr><td class="n">23x</td><td>conversion rate of AI visitors versus organic</td></tr>
+    </tbody>
+  </table>
+</section>
+
+  <section class="part">
+    <h2>What to do</h2>
+    <ul class="points do">
+<li>Build the AI traffic channel group in GA4 today, even if the number is tiny.</li>
+<li>Add a &#x27;how did you hear about us&#x27; question with AI options to your sign-up or checkout flow. It is the single highest-value item in this lesson.</li>
+<li>Check which of your pages citation bots read most, and keep those current.</li>
+    </ul>
+  </section>
+
+  <nav class="pn"><a class="prev" href="lesson-3-4.html"><span>Previous</span>The technical checks</a><a class="next" href="lesson-4-2.html"><span>Next</span>Is it worth it, and what to do this week</a></nav>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Personal notes on the <a href="https://ahrefs.com/academy/aeo-course" target="_blank" rel="noopener">Answer Engine Optimization course by Ahrefs</a>. All research and figures are Ahrefs'. Summary and wording are mine.</p>
+  </div>
+</footer>
+</body>
+</html>
